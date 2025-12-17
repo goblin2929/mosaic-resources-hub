@@ -1,0 +1,929 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resources | Guides & Tips for Parents | Mosaic Singapore</title>
+    <meta name="description" content="Helpful resources for parents - parenting tips, educational guides, FAQs and expert advice to support your child's learning journey.">
+
+    <!-- Google Fonts fallback for Rounded Elegance -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* ========== CSS Variables ========== */
+        :root {
+            --primary-blue: #3373B7;
+            --accent-gold: #FAAF16;
+            --white: #FFFFFF;
+            --light-gray: #F8F9FA;
+            --text-dark: #333333;
+            --text-gray: #666666;
+            --shadow: 0px 4px 10px -2px rgba(0,0,0,0.1);
+            --shadow-hover: 0px 8px 20px -4px rgba(0,0,0,0.15);
+            --border-radius: 8px;
+            --btn-radius: 30px;
+        }
+
+        /* ========== Reset & Base ========== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Nunito', 'Rounded Elegance', sans-serif;
+            font-size: 16px;
+            line-height: 1.6;
+            color: var(--text-dark);
+            background-color: var(--white);
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        /* ========== Container ========== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 3em;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.5em;
+            }
+        }
+
+        /* ========== Hero Section ========== */
+        .hero {
+            background: #1a3a6e;
+            min-height: 500px;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 3em;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            position: relative;
+            z-index: 2;
+            width: 100%;
+        }
+
+        .hero-content {
+            max-width: 550px;
+            color: var(--white);
+        }
+
+        .hero h1 {
+            font-size: 44px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.2;
+        }
+
+        .hero p {
+            font-size: 20px;
+            opacity: 0.95;
+            margin-bottom: 0;
+            line-height: 1.5;
+        }
+
+        .hero-image {
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-image img {
+            max-height: 420px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* Tangram Shapes */
+        .tangram-shapes {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 400px;
+            height: 300px;
+            z-index: 1;
+        }
+
+        .tangram-piece {
+            position: absolute;
+        }
+
+        /* Large blue triangle */
+        .tangram-blue {
+            width: 0;
+            height: 0;
+            border-left: 120px solid transparent;
+            border-right: 120px solid transparent;
+            border-bottom: 200px solid #4a90c2;
+            bottom: 100px;
+            left: 80px;
+            transform: rotate(-15deg);
+        }
+
+        /* Pink/magenta shape */
+        .tangram-pink {
+            width: 100px;
+            height: 120px;
+            background: #e91e8c;
+            bottom: 0;
+            left: 0;
+            clip-path: polygon(0 0, 100% 50%, 100% 100%, 0 100%);
+        }
+
+        /* Green triangle */
+        .tangram-green {
+            width: 0;
+            height: 0;
+            border-left: 80px solid transparent;
+            border-right: 80px solid transparent;
+            border-bottom: 100px solid #8dc63f;
+            bottom: 0;
+            left: 100px;
+        }
+
+        /* Yellow shape */
+        .tangram-yellow {
+            width: 90px;
+            height: 90px;
+            background: #ffdd00;
+            bottom: 0;
+            left: 240px;
+            clip-path: polygon(0 0, 100% 0, 100% 100%, 30% 100%);
+        }
+
+        /* Orange square */
+        .tangram-orange {
+            width: 80px;
+            height: 80px;
+            background: #f7941d;
+            bottom: 0;
+            left: 330px;
+            border-radius: 8px;
+        }
+
+        @media (max-width: 992px) {
+            .hero {
+                min-height: 400px;
+            }
+            .hero-container {
+                flex-direction: column;
+                text-align: center;
+                padding: 50px 2em;
+            }
+            .hero-content {
+                max-width: 100%;
+                margin-bottom: 30px;
+            }
+            .hero h1 {
+                font-size: 36px;
+            }
+            .hero-image img {
+                max-height: 300px;
+            }
+            .tangram-shapes {
+                width: 300px;
+                height: 200px;
+                opacity: 0.6;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero {
+                min-height: auto;
+            }
+            .hero-container {
+                padding: 40px 1.5em;
+            }
+            .hero h1 {
+                font-size: 28px;
+            }
+            .hero p {
+                font-size: 16px;
+            }
+            .hero-image img {
+                max-height: 250px;
+            }
+            .tangram-shapes {
+                display: none;
+            }
+        }
+
+        /* ========== Section Styles ========== */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-light {
+            background-color: var(--light-gray);
+        }
+
+        .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            color: var(--text-gray);
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 48px;
+        }
+
+        @media (max-width: 768px) {
+            .section {
+                padding: 60px 0;
+            }
+            .section-title {
+                font-size: 28px;
+            }
+            .section-subtitle {
+                font-size: 16px;
+                margin-bottom: 32px;
+            }
+        }
+
+        /* ========== Resource Cards Grid ========== */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+        }
+
+        @media (max-width: 992px) {
+            .cards-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .cards-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* ========== Resource Card ========== */
+        .resource-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            box-shadow: var(--shadow);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-bottom: 4px solid var(--primary-blue);
+        }
+
+        .resource-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+        }
+
+        .resource-card-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            background-color: var(--light-gray);
+        }
+
+        .resource-card-content {
+            padding: 24px;
+        }
+
+        .resource-card-tag {
+            display: inline-block;
+            background-color: var(--accent-gold);
+            color: var(--text-dark);
+            font-size: 12px;
+            font-weight: 600;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+
+        .resource-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 12px;
+            line-height: 1.3;
+        }
+
+        .resource-card p {
+            font-size: 14px;
+            color: var(--text-gray);
+            margin-bottom: 16px;
+            line-height: 1.5;
+        }
+
+        .resource-card-link {
+            display: inline-flex;
+            align-items: center;
+            color: var(--primary-blue);
+            font-weight: 600;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        .resource-card-link:hover {
+            color: var(--accent-gold);
+        }
+
+        .resource-card-link svg {
+            margin-left: 6px;
+            transition: transform 0.3s ease;
+        }
+
+        .resource-card-link:hover svg {
+            transform: translateX(4px);
+        }
+
+        /* ========== Category Cards ========== */
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 24px;
+        }
+
+        @media (max-width: 768px) {
+            .category-grid {
+                grid-template-columns: 1fr;
+                gap: 16px;
+            }
+        }
+
+        .category-card {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            padding: 32px 24px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .category-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-hover);
+            border-color: var(--accent-gold);
+        }
+
+        .category-icon {
+            width: 64px;
+            height: 64px;
+            background-color: var(--primary-blue);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+        }
+
+        .category-icon svg {
+            width: 32px;
+            height: 32px;
+            fill: var(--white);
+        }
+
+        .category-card h3 {
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--text-dark);
+            margin-bottom: 8px;
+        }
+
+        .category-card p {
+            font-size: 14px;
+            color: var(--text-gray);
+        }
+
+        /* ========== CTA Section ========== */
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, #2a5d94 100%);
+            padding: 60px 0;
+            text-align: center;
+            color: var(--white);
+        }
+
+        .cta-section h2 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 16px;
+        }
+
+        .cta-section p {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 24px;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 16px 40px;
+            font-size: 16px;
+            font-weight: 600;
+            border-radius: var(--btn-radius);
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn-primary {
+            background-color: var(--accent-gold);
+            color: var(--text-dark);
+        }
+
+        .btn-primary:hover {
+            background-color: #e59d0d;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--white);
+            color: var(--primary-blue);
+        }
+
+        @media (max-width: 768px) {
+            .cta-section h2 {
+                font-size: 26px;
+            }
+            .cta-section p {
+                font-size: 16px;
+            }
+        }
+
+        /* ========== FAQ Preview ========== */
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: var(--white);
+            border-radius: var(--border-radius);
+            margin-bottom: 16px;
+            box-shadow: var(--shadow);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 20px 24px;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-dark);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background-color: var(--light-gray);
+        }
+
+        .faq-question svg {
+            flex-shrink: 0;
+            margin-left: 16px;
+            fill: var(--primary-blue);
+            transition: transform 0.3s ease;
+        }
+
+        .faq-answer {
+            padding: 0 24px 20px;
+            font-size: 15px;
+            color: var(--text-gray);
+            line-height: 1.6;
+        }
+
+        .view-all-link {
+            text-align: center;
+            margin-top: 32px;
+        }
+
+        .view-all-link a {
+            color: var(--primary-blue);
+            font-weight: 600;
+            font-size: 16px;
+            display: inline-flex;
+            align-items: center;
+        }
+
+        .view-all-link a:hover {
+            color: var(--accent-gold);
+        }
+
+        .view-all-link svg {
+            margin-left: 8px;
+        }
+
+        /* ========== Header/Navigation ========== */
+        .header {
+            background: var(--white);
+            padding: 16px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 3em;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        /* SVG Logo placeholder */
+        .logo-svg {
+            height: 50px;
+            width: auto;
+        }
+
+        .nav {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .nav a {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--text-dark);
+            text-decoration: none;
+            transition: color 0.3s ease;
+            position: relative;
+        }
+
+        .nav a:hover {
+            color: var(--primary-blue);
+        }
+
+        .nav a::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--accent-gold);
+            transition: width 0.3s ease;
+        }
+
+        .nav a:hover::after {
+            width: 100%;
+        }
+
+        .nav a.active {
+            color: var(--primary-blue);
+        }
+
+        .nav a.active::after {
+            width: 100%;
+        }
+
+        /* Mobile menu toggle */
+        .mobile-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 5px;
+            cursor: pointer;
+            padding: 5px;
+        }
+
+        .mobile-toggle span {
+            width: 25px;
+            height: 3px;
+            background-color: var(--text-dark);
+            border-radius: 2px;
+        }
+
+        @media (max-width: 992px) {
+            .header-container {
+                padding: 0 2em;
+            }
+            .nav {
+                gap: 20px;
+            }
+            .nav a {
+                font-size: 14px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 0 1.5em;
+            }
+            .mobile-toggle {
+                display: flex;
+            }
+            .nav {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--white);
+                flex-direction: column;
+                padding: 20px;
+                gap: 16px;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            .nav.active {
+                display: flex;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header/Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="/" class="logo">
+                <!-- Mosaic Logo SVG -->
+                <svg class="logo-svg" viewBox="0 0 200 60" xmlns="http://www.w3.org/2000/svg">
+                    <!-- M shape with colorful pieces -->
+                    <polygon points="5,50 20,10 35,50 28,50 20,25 12,50" fill="#3373B7"/>
+                    <polygon points="8,50 5,50 12,30" fill="#e91e8c"/>
+                    <polygon points="32,50 35,50 28,30" fill="#8dc63f"/>
+                    <rect x="14" y="38" width="12" height="12" fill="#ffdd00"/>
+                    <polygon points="20,10 26,22 14,22" fill="#f7941d"/>
+                    <!-- Mosaic text -->
+                    <text x="45" y="38" font-family="Nunito, sans-serif" font-size="28" font-weight="700" fill="#3373B7">Mosaic</text>
+                    <text x="45" y="52" font-family="Nunito, sans-serif" font-size="10" fill="#666">play-inspired learning</text>
+                </svg>
+            </a>
+
+            <nav class="nav">
+                <a href="/about-us/">about us</a>
+                <a href="/our-services/">our services</a>
+                <a href="/campus/">campus</a>
+                <a href="/overseas-partnerships/">overseas partnerships</a>
+                <a href="/resources/" class="active">resources</a>
+                <a href="/contact/">contact</a>
+            </nav>
+
+            <div class="mobile-toggle" onclick="document.querySelector('.nav').classList.toggle('active')">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Tangram Shapes -->
+        <div class="tangram-shapes">
+            <div class="tangram-piece tangram-blue"></div>
+            <div class="tangram-piece tangram-pink"></div>
+            <div class="tangram-piece tangram-green"></div>
+            <div class="tangram-piece tangram-yellow"></div>
+            <div class="tangram-piece tangram-orange"></div>
+        </div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Resources for Parents</h1>
+                <p>Helpful guides, tips, and expert advice to support your child's learning journey</p>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=500&h=600&fit=crop" alt="Happy child learning">
+            </div>
+        </div>
+    </section>
+
+    <!-- Resource Categories -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Browse by Category</h2>
+            <p class="section-subtitle">Find the resources you need to help your child thrive</p>
+
+            <div class="category-grid">
+                <a href="/resources/parenting-tips/" class="category-card">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+                    </div>
+                    <h3>Parenting Tips</h3>
+                    <p>Practical advice for everyday parenting</p>
+                </a>
+
+                <a href="/resources/educational-guides/" class="category-card">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/></svg>
+                    </div>
+                    <h3>Educational Guides</h3>
+                    <p>Support your child's learning at home</p>
+                </a>
+
+                <a href="/resources/faqs/" class="category-card">
+                    <div class="category-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 17h-2v-2h2v2zm2.07-7.75l-.9.92C13.45 12.9 13 13.5 13 15h-2v-.5c0-1.1.45-2.1 1.17-2.83l1.24-1.26c.37-.36.59-.86.59-1.41 0-1.1-.9-2-2-2s-2 .9-2 2H8c0-2.21 1.79-4 4-4s4 1.79 4 4c0 .88-.36 1.68-.93 2.25z"/></svg>
+                    </div>
+                    <h3>FAQs</h3>
+                    <p>Answers to common questions</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Resources -->
+    <section class="section section-light">
+        <div class="container">
+            <h2 class="section-title">Featured Resources</h2>
+            <p class="section-subtitle">Our most popular guides and articles for parents</p>
+
+            <div class="cards-grid">
+                <article class="resource-card">
+                    <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=200&fit=crop" alt="Child learning" class="resource-card-image">
+                    <div class="resource-card-content">
+                        <span class="resource-card-tag">Guide</span>
+                        <h3>How to Choose the Right Student Care Centre</h3>
+                        <p>A comprehensive guide to help parents evaluate and select the best after-school care for their child.</p>
+                        <a href="#" class="resource-card-link">
+                            Read More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="resource-card">
+                    <img src="https://images.unsplash.com/photo-1544776193-352d25ca82cd?w=400&h=200&fit=crop" alt="Homework time" class="resource-card-image">
+                    <div class="resource-card-content">
+                        <span class="resource-card-tag">Tips</span>
+                        <h3>5 Ways to Make Homework Time Less Stressful</h3>
+                        <p>Simple strategies to create a positive homework routine and reduce daily struggles.</p>
+                        <a href="#" class="resource-card-link">
+                            Read More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="resource-card">
+                    <img src="https://images.unsplash.com/photo-1472162072942-cd5147eb3902?w=400&h=200&fit=crop" alt="Children playing" class="resource-card-image">
+                    <div class="resource-card-content">
+                        <span class="resource-card-tag">Article</span>
+                        <h3>The Importance of Play-Based Learning</h3>
+                        <p>Why play is essential for your child's development and how to encourage it at home.</p>
+                        <a href="#" class="resource-card-link">
+                            Read More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="resource-card">
+                    <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=400&h=200&fit=crop" alt="Child reading" class="resource-card-image">
+                    <div class="resource-card-content">
+                        <span class="resource-card-tag">Guide</span>
+                        <h3>Building Your Child's Reading Habit</h3>
+                        <p>Age-appropriate tips to nurture a love for reading in primary school children.</p>
+                        <a href="#" class="resource-card-link">
+                            Read More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="resource-card">
+                    <img src="https://images.unsplash.com/photo-1560969184-10fe8719e047?w=400&h=200&fit=crop" alt="Screen time" class="resource-card-image">
+                    <div class="resource-card-content">
+                        <span class="resource-card-tag">Tips</span>
+                        <h3>Managing Screen Time Effectively</h3>
+                        <p>Practical approaches to balance digital devices with other activities.</p>
+                        <a href="#" class="resource-card-link">
+                            Read More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                    </div>
+                </article>
+
+                <article class="resource-card">
+                    <img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=400&h=200&fit=crop" alt="Life skills" class="resource-card-image">
+                    <div class="resource-card-content">
+                        <span class="resource-card-tag">Article</span>
+                        <h3>Teaching Life Skills to Primary Schoolers</h3>
+                        <p>Essential skills every child should learn and how to teach them at home.</p>
+                        <a href="#" class="resource-card-link">
+                            Read More
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Preview Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Quick answers to common parent questions</p>
+
+            <div class="faq-list">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What ages do you accept for student care?
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        Our student care programme is designed for primary school children aged 7 to 12 years old (Primary 1 to Primary 6).
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        What are your operating hours?
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        We operate from Monday to Friday, providing before-school care from 7:00 AM and after-school care until 7:00 PM. Extended hours are available during school holidays.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        Is homework supervision included?
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! Our programme includes dedicated homework time with supervision and guidance from our experienced educators to help children complete their assignments.
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        How do I enrol my child?
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path d="M7 10l5 5 5-5z"/></svg>
+                    </div>
+                    <div class="faq-answer">
+                        You can start the enrolment process by visiting our Enrolment page or contacting us directly. We recommend scheduling a centre visit to meet our team and see our facilities.
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-all-link">
+                <a href="/resources/faqs/">
+                    View All FAQs
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4l-1.41 1.41L16.17 11H4v2h12.17l-5.58 5.59L12 20l8-8z"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Have More Questions?</h2>
+            <p>Our team is here to help you find the best care solution for your child</p>
+            <a href="/contact/" class="btn btn-primary">Contact Us</a>
+        </div>
+    </section>
+
+</body>
+</html>
